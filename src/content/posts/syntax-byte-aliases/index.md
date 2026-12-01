@@ -3,9 +3,8 @@ title: 'SyntaxByte: .NET Project Aliases'
 published: 2026-11-22
 draft: true
 series: 'Syntax Bytes'
-tags: ['syntax-bytes', 'dotnet', 'regex',]
+tags: ['syntax-bytes', 'dotnet']
 ---
-
 
 .csproj:
 
