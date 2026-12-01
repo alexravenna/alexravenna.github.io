@@ -1,7 +1,6 @@
 ---
-title: 'KnowBit: .NET Regex Anchors'
+title: 'SyntaxByte: .NET Regex Anchors'
 published: 2026-11-22
-description: 'How I added MarkdownSnippets to this website.'
 draft: true
 series: 'Syntax Bytes'
 tags: ['syntax-bytes', 'dotnet', 'regex',]
